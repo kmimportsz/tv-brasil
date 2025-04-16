@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TV Brasil</title>
+</head>
+<body style="font-family: Arial; text-align: center; padding: 30px;">
+  <h1>📺 TV Brasil</h1>
+  <p>Assista canais grátis aqui:</p>
+
+  <ul style="list-style: none; padding: 0;">
+    <li>Globo HD</li>
+    <li>Globo SD</li>
+    <li>SBT HD</li>
+    <li>SBT SD</li>
+    <li>Record HD</li>
+    <li>Record SD</li>
+  </ul>
+
+  <p style="color: gray;">(Em breve com links e vídeos ao vivo)</p>
+</body>
+</html>
